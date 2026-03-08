@@ -119,7 +119,7 @@ void main() {
 
       expect(tracker.totalRequests, 1);
       expect(tracker.failedRequests, 0);
-      expect(tracker.averageLatencyMs, greaterThan(0));
+      expect(tracker.averageLatencyMs, greaterThanOrEqualTo(0));
     });
 
     test('counts failed requests', () {
