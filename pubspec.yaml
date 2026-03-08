@@ -1,6 +1,6 @@
 name: flutter_app_vitals
-description: "A new Flutter package project."
-version: 0.0.1
+description: "Real-time Flutter performance monitoring overlay — startup time, FPS, memory, CPU, network latency, and widget rebuild tracking."
+version: 0.1.0
 homepage:
 
 environment:
