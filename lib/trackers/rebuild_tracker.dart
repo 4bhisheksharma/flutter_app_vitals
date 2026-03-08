@@ -12,8 +12,7 @@ class RebuildTracker {
   void recordRebuild([String? widgetName]) {
     _totalRebuilds++;
     if (widgetName != null) {
-      _rebuildsByWidget[widgetName] =
-          (_rebuildsByWidget[widgetName] ?? 0) + 1;
+      _rebuildsByWidget[widgetName] = (_rebuildsByWidget[widgetName] ?? 0) + 1;
     }
   }
 

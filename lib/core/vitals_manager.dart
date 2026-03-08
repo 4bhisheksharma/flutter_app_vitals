@@ -49,12 +49,12 @@ class VitalsManager extends ChangeNotifier {
     MemoryTracker? memoryTracker,
     CpuTracker? cpuTracker,
     this.updateInterval = const Duration(seconds: 1),
-  })  : startupTracker = startupTracker ?? StartupTracker(),
-        fpsTracker = fpsTracker ?? FpsTracker(),
-        rebuildTracker = rebuildTracker ?? RebuildTracker(),
-        networkTracker = networkTracker ?? NetworkTracker(),
-        memoryTracker = memoryTracker ?? MemoryTracker(),
-        cpuTracker = cpuTracker ?? CpuTracker();
+  }) : startupTracker = startupTracker ?? StartupTracker(),
+       fpsTracker = fpsTracker ?? FpsTracker(),
+       rebuildTracker = rebuildTracker ?? RebuildTracker(),
+       networkTracker = networkTracker ?? NetworkTracker(),
+       memoryTracker = memoryTracker ?? MemoryTracker(),
+       cpuTracker = cpuTracker ?? CpuTracker();
 
   /// Latest aggregated performance report.
   PerformanceReport get report => _report;
@@ -91,10 +91,7 @@ class VitalsManager extends ChangeNotifier {
   Future<void> refresh() => _updateReport();
 
   Future<void> _updateReport() async {
-    await Future.wait([
-      memoryTracker.update(),
-      cpuTracker.update(),
-    ]);
+    await Future.wait([memoryTracker.update(), cpuTracker.update()]);
 
     _report = PerformanceReport(
       startupTimeMs: startupTracker.startupTimeMs,

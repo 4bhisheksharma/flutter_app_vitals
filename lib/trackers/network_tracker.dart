@@ -73,10 +73,7 @@ class NetworkTracker {
   }
 
   /// Mark a tracked request as complete.
-  void completeRequest(
-    NetworkRequestRecord record, {
-    required int statusCode,
-  }) {
+  void completeRequest(NetworkRequestRecord record, {required int statusCode}) {
     record._endTime = DateTime.now();
     record._statusCode = statusCode;
   }
@@ -94,8 +91,7 @@ class NetworkTracker {
     final record = trackRequest(url, method: method);
     try {
       final result = await call();
-      final code =
-          extractStatusCode != null ? extractStatusCode(result) : 200;
+      final code = extractStatusCode != null ? extractStatusCode(result) : 200;
       completeRequest(record, statusCode: code);
       return result;
     } catch (_) {

@@ -13,7 +13,7 @@
 ///   runApp(MyApp());
 /// }
 /// ```
-library flutter_app_vitals;
+library;
 
 export 'core/performance_report.dart';
 export 'core/vitals_manager.dart';

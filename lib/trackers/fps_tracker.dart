@@ -1,5 +1,4 @@
 import 'dart:collection';
-import 'dart:ui' show FrameTiming;
 
 import 'package:flutter/scheduler.dart';
 

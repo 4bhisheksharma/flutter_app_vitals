@@ -24,11 +24,7 @@ class VitalsOverlay extends StatefulWidget {
   /// Whether the overlay is visible.
   final bool enabled;
 
-  const VitalsOverlay({
-    super.key,
-    this.vitalsManager,
-    this.enabled = true,
-  });
+  const VitalsOverlay({super.key, this.vitalsManager, this.enabled = true});
 
   @override
   State<VitalsOverlay> createState() => _VitalsOverlayState();
@@ -38,8 +34,7 @@ class _VitalsOverlayState extends State<VitalsOverlay> {
   Offset _position = const Offset(10, 50);
   bool _minimized = false;
 
-  VitalsManager get _manager =>
-      widget.vitalsManager ?? VitalsManager.instance;
+  VitalsManager get _manager => widget.vitalsManager ?? VitalsManager.instance;
 
   @override
   void initState() {
@@ -50,8 +45,7 @@ class _VitalsOverlayState extends State<VitalsOverlay> {
   @override
   void didUpdateWidget(VitalsOverlay oldWidget) {
     super.didUpdateWidget(oldWidget);
-    final oldManager =
-        oldWidget.vitalsManager ?? VitalsManager.instance;
+    final oldManager = oldWidget.vitalsManager ?? VitalsManager.instance;
     if (oldManager != _manager) {
       oldManager.removeListener(_onUpdate);
       _manager.addListener(_onUpdate);
@@ -106,10 +100,7 @@ class _VitalsOverlayState extends State<VitalsOverlay> {
           children: [
             Icon(Icons.speed, color: Colors.greenAccent, size: 14),
             SizedBox(width: 4),
-            Text(
-              'Vitals',
-              style: TextStyle(color: Colors.white, fontSize: 11),
-            ),
+            Text('Vitals', style: TextStyle(color: Colors.white, fontSize: 11)),
           ],
         ),
       ),
