@@ -128,3 +128,16 @@ lib/
   overlay/
     vitals_overlay.dart          # floating dashboard widget
 ```
+
+## License
+
+MIT License. See [LICENSE](LICENSE) for details.
+
+## Author
+
+Developed by **Abhishek Sharma**
+
+- Portfolio: [abhishek-sharma.com.np](https://www.abhishek-sharma.com.np/)
+- GitHub: [@4bhisheksharma](https://github.com/4bhisheksharma)
+
+Contributions and issues are welcome — please open a ticket on [GitHub](https://github.com/4bhisheksharma/flutter_app_vitals/issues).

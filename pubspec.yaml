@@ -1,11 +1,13 @@
 name: flutter_app_vitals
 description: "Real-time Flutter performance monitoring overlay — startup time, FPS, memory, CPU, network latency, and widget rebuild tracking."
 version: 0.1.0
-homepage:
+homepage: https://www.abhishek-sharma.com.np/
+repository: https://github.com/4bhisheksharma/flutter_app_vitals
+issue_tracker: https://github.com/4bhisheksharma/flutter_app_vitals/issues
 
 environment:
   sdk: ^3.8.1
-  flutter: ">=1.17.0"
+  flutter: ">=3.0.0"
 
 dependencies:
   flutter:
